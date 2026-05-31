@@ -1,0 +1,12 @@
+<svg width="1050" height="720" viewBox="0 0 1050 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1050" height="720" rx="38" fill="#F8FAFC"/>
+<circle cx="525" cy="360" r="260" fill="#0B2545" opacity=".06"/>
+<circle cx="525" cy="360" r="180" fill="#123F5F" opacity=".045"/>
+<path d="M156 388C292 244 438 250 545 315C650 380 738 255 902 205" stroke="#123F5F" stroke-width="4" stroke-dasharray="13 14"/>
+<path d="M168 505C320 470 400 392 540 430C690 472 765 530 895 420" stroke="#F4A261" stroke-width="4" stroke-dasharray="13 14"/>
+<path d="M262 220C345 332 450 345 548 300C680 238 762 312 835 360" stroke="#2DD4BF" stroke-width="4" stroke-dasharray="13 14"/>
+<g fill="#0B2545"><circle cx="156" cy="388" r="18"/><circle cx="545" cy="315" r="18"/><circle cx="902" cy="205" r="18"/><circle cx="168" cy="505" r="18"/><circle cx="540" cy="430" r="18"/><circle cx="895" cy="420" r="18"/><circle cx="262" cy="220" r="18"/><circle cx="835" cy="360" r="18"/></g>
+<g fill="#F4A261"><circle cx="156" cy="388" r="7"/><circle cx="545" cy="315" r="7"/><circle cx="902" cy="205" r="7"/><circle cx="168" cy="505" r="7"/><circle cx="540" cy="430" r="7"/><circle cx="895" cy="420" r="7"/><circle cx="262" cy="220" r="7"/><circle cx="835" cy="360" r="7"/></g>
+<text x="72" y="92" font-family="Arial" font-size="31" font-weight="700" fill="#0B2545">Industrial Sourcing Network</text>
+<text x="72" y="132" font-family="Arial" font-size="16" fill="#64748B">Egypt • MENA • Europe • Asia</text>
+</svg>

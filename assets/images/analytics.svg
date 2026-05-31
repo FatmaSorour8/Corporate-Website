@@ -1,0 +1,15 @@
+<svg width="900" height="620" viewBox="0 0 900 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="900" height="620" rx="34" fill="#0B2545"/>
+<circle cx="740" cy="96" r="140" fill="#F4A261" opacity=".18"/>
+<circle cx="150" cy="535" r="150" fill="#2DD4BF" opacity=".12"/>
+<rect x="74" y="78" width="752" height="464" rx="26" fill="white" opacity=".08" stroke="white" stroke-opacity=".18"/>
+<rect x="130" y="370" width="80" height="92" rx="12" fill="#F4A261"/>
+<rect x="254" y="305" width="80" height="157" rx="12" fill="#2DD4BF"/>
+<rect x="378" y="245" width="80" height="217" rx="12" fill="#E2E8F0"/>
+<rect x="502" y="175" width="80" height="287" rx="12" fill="#F4A261"/>
+<rect x="626" y="125" width="80" height="337" rx="12" fill="#2DD4BF"/>
+<path d="M130 245C250 170 320 190 420 132C540 64 612 90 708 50" stroke="white" stroke-width="5" stroke-linecap="round"/>
+<circle cx="130" cy="245" r="9" fill="white"/><circle cx="420" cy="132" r="9" fill="white"/><circle cx="708" cy="50" r="9" fill="white"/>
+<text x="130" y="145" font-family="Arial" font-size="34" font-weight="700" fill="white">RFQ Performance</text>
+<text x="130" y="185" font-family="Arial" font-size="17" fill="#CBD5E1">Visual procurement indicators</text>
+</svg>

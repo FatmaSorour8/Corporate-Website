@@ -1,0 +1,172 @@
+{
+  "home": {
+    "heroEyebrow": "Egypt-based B2B Industrial Partner",
+    "heroTitle": "Premium Industrial Supply & Procurement Solutions from Egypt",
+    "heroSubtitle": "NileForge supports factories, contractors and B2B companies with reliable industrial supplies, sourcing, RFQ handling and procurement coordination.",
+    "primaryCta": "Submit RFQ",
+    "secondaryCta": "Explore Capabilities",
+    "stats": [
+      {
+        "number": "40+",
+        "label": "Supply Categories"
+      },
+      {
+        "number": "15+",
+        "label": "Sourcing Markets"
+      },
+      {
+        "number": "24h",
+        "label": "RFQ Response"
+      },
+      {
+        "number": "EG",
+        "label": "Egypt Based"
+      }
+    ],
+    "capabilities": [
+      {
+        "icon": "fa-solid fa-industry",
+        "title": "Industrial Supplies",
+        "text": "Equipment, tools, materials and operational essentials for industrial buyers."
+      },
+      {
+        "icon": "fa-solid fa-gears",
+        "title": "MRO & Spare Parts",
+        "text": "Maintenance, repair and operations sourcing for factories and contractors."
+      },
+      {
+        "icon": "fa-solid fa-globe",
+        "title": "Global Sourcing",
+        "text": "Supplier coordination across regional and international industrial markets."
+      },
+      {
+        "icon": "fa-solid fa-truck-ramp-box",
+        "title": "Logistics Support",
+        "text": "Clear order coordination from quotation to shipment and delivery follow-up."
+      }
+    ],
+    "industries": [
+      "Manufacturing",
+      "Construction",
+      "Oil & Gas",
+      "Facilities",
+      "Power & Utilities",
+      "Logistics",
+      "Food Processing",
+      "Infrastructure"
+    ],
+    "visualMetrics": [
+      {
+        "label": "Quotation Accuracy",
+        "value": "96%"
+      },
+      {
+        "label": "Supplier Matching",
+        "value": "88%"
+      },
+      {
+        "label": "Procurement Speed",
+        "value": "92%"
+      }
+    ]
+  },
+  "about": {
+    "title": "An Egyptian Industrial Partner Built for Reliable Procurement",
+    "intro": "NileForge Industrial Solutions is a corporate B2B supply and sourcing company based in Egypt, serving factories, contractors, maintenance teams and industrial operators.",
+    "vision": "To become a trusted Egyptian gateway for reliable industrial procurement and international sourcing partnerships.",
+    "mission": "To simplify B2B procurement through clear communication, verified sourcing, transparent quotations and professional delivery coordination.",
+    "timeline": [
+      {
+        "year": "01",
+        "title": "Requirement Analysis",
+        "text": "We review product lists, technical specifications, quantities and delivery priorities."
+      },
+      {
+        "year": "02",
+        "title": "Supplier Matching",
+        "text": "We identify suitable local, regional or international sourcing channels."
+      },
+      {
+        "year": "03",
+        "title": "Quotation Validation",
+        "text": "We coordinate pricing, alternatives, technical notes and commercial conditions."
+      },
+      {
+        "year": "04",
+        "title": "Order Coordination",
+        "text": "We support purchase steps, shipment follow-up and delivery communication."
+      }
+    ]
+  },
+  "services": {
+    "title": "Industrial Supply & Sourcing Capabilities",
+    "items": [
+      {
+        "icon": "fa-solid fa-screwdriver-wrench",
+        "title": "MRO & Spare Parts",
+        "text": "Maintenance, repair and operational spare parts for industrial environments."
+      },
+      {
+        "icon": "fa-solid fa-bolt",
+        "title": "Electrical Supplies",
+        "text": "Cables, panels, accessories, control components and electrical consumables."
+      },
+      {
+        "icon": "fa-solid fa-gear",
+        "title": "Mechanical Components",
+        "text": "Valves, bearings, fittings, pumps, fasteners and mechanical products."
+      },
+      {
+        "icon": "fa-solid fa-helmet-safety",
+        "title": "Safety & PPE",
+        "text": "Workplace safety, PPE, signage and facility protection products."
+      },
+      {
+        "icon": "fa-solid fa-boxes-stacked",
+        "title": "Bulk Procurement",
+        "text": "Volume purchasing support for recurring and project-based requirements."
+      },
+      {
+        "icon": "fa-solid fa-file-invoice",
+        "title": "RFQ Management",
+        "text": "Professional quotation handling for technical and commercial requests."
+      },
+      {
+        "icon": "fa-solid fa-warehouse",
+        "title": "Facility Supplies",
+        "text": "Operational materials and consumables for factories and buildings."
+      },
+      {
+        "icon": "fa-solid fa-diagram-project",
+        "title": "Project Sourcing",
+        "text": "Structured sourcing support for construction and infrastructure projects."
+      }
+    ]
+  },
+  "partners": {
+    "title": "Supplier Network with Local Egyptian Strength and Global Reach",
+    "intro": "Our supply model combines Egyptian market understanding with selected regional and international sourcing channels.",
+    "cards": [
+      {
+        "region": "Egypt",
+        "focus": "Local supplier coordination, fast communication and market access."
+      },
+      {
+        "region": "MENA",
+        "focus": "Regional sourcing channels for competitive industrial requirements."
+      },
+      {
+        "region": "Europe",
+        "focus": "Specialized manufacturers and quality-focused technical products."
+      },
+      {
+        "region": "Asia",
+        "focus": "Large-scale sourcing, bulk purchasing and cost-efficient options."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Send Your Industrial Inquiry",
+    "subtitle": "Share your product list, RFQ, quantities or technical specifications and our team will respond with the next step."
+  }
+}
